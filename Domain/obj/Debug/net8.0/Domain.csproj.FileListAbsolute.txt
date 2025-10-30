@@ -1,0 +1,12 @@
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\bin\Debug\net8.0\Domain.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Domain\obj\Debug\net8.0\ref\Domain.dll

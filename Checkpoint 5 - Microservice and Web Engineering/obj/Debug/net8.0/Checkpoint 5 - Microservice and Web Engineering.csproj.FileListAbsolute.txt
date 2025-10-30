@@ -30,3 +30,18 @@ D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice a
 D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\obj\Debug\net8.0\Checkpoint 5 - Microservice and Web Engineering.pdb
 D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\obj\Debug\net8.0\Checkpoint 5 - Microservice and Web Engineering.genruntimeconfig.cache
 D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\obj\Debug\net8.0\ref\Checkpoint 5 - Microservice and Web Engineering.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Dapper.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\MySqlConnector.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Pipelines.Sockets.Unofficial.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\StackExchange.Redis.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Domain.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Repository.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Service.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Repository.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Service.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\bin\Debug\net8.0\Domain.pdb

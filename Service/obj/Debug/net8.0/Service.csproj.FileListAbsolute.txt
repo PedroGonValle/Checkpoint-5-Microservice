@@ -1,0 +1,16 @@
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\bin\Debug\net8.0\Service.deps.json
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\bin\Debug\net8.0\Service.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\bin\Debug\net8.0\Service.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\bin\Debug\net8.0\Domain.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\bin\Debug\net8.0\Domain.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.sourcelink.json
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\refint\Service.dll
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\Service.pdb
+D:\Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering\Service\obj\Debug\net8.0\ref\Service.dll

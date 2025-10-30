@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "Service\Service.csproj", "{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository", "Repository\Repository.csproj", "{9DF0B1C2-16E6-4777-8A5B-8CF47A5A32D9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DF0B1C2-16E6-4777-8A5B-8CF47A5A32D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DF0B1C2-16E6-4777-8A5B-8CF47A5A32D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DF0B1C2-16E6-4777-8A5B-8CF47A5A32D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DF0B1C2-16E6-4777-8A5B-8CF47A5A32D9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
