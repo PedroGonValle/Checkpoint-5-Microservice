@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace Domain
 {
-    internal class MovimentacaoEstoque
+    public class MovimentacaoEstoque
     {
-        public int Id { get; set; }
+        public int Codigo { get; set; }
+        public string Tipo { get; set; }
         public int Quantidade { get; set; }
         public DateTime DataMovimentacao { get; set; }
         public int Lote { get; set; }

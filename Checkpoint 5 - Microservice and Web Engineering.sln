@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36109.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Checkpoint 5 - Microservice and Web Engineering", "Checkpoint 5 - Microservice and Web Engineering\Checkpoint 5 - Microservice and Web Engineering.csproj", "{0C4B190A-0598-4E32-B606-48E00BE8CA12}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{C9D376BC-91C8-41E8-B391-A3B68738E87D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "Service\Service.csproj", "{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{0C4B190A-0598-4E32-B606-48E00BE8CA12}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0C4B190A-0598-4E32-B606-48E00BE8CA12}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0C4B190A-0598-4E32-B606-48E00BE8CA12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9D376BC-91C8-41E8-B391-A3B68738E87D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9D376BC-91C8-41E8-B391-A3B68738E87D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9D376BC-91C8-41E8-B391-A3B68738E87D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9D376BC-91C8-41E8-B391-A3B68738E87D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9F395E0-0A26-40AD-9CD4-29F8D0DFF082}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
